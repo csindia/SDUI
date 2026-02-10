@@ -1,0 +1,6 @@
+@SDUI.API_HostAddress = http://localhost:5062
+
+GET {{SDUI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
